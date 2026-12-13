@@ -12,6 +12,8 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Compiling test.java...'
+                bat 'javac test.java'
+                echo 'Running Java program...'
                 bat 'java test'
             }
         }
